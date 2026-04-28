@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GROWH DIGITAL | Stories & Successes</title>
+    <meta name="description" content="Discover our unique style and read case studies about how we scaled businesses in automotive, real estate, and furniture.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <div class="ambient-background">
+        <div class="blob blob-purple"></div>
+        <div class="blob blob-cyan"></div>
+        <div class="blob blob-purple-2"></div>
+    </div>
+    <canvas id="sparkles-canvas"></canvas>
+    
+    <nav class="navbar">
+        <div class="logo">GROWH<span>DIGITAL</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#approach">Our Approach</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="stories.html" style="color: var(--accent-cyan);">Success Stories</a></li>
+        </ul>
+        <a href="index.html#contact" class="btn btn-primary">Scale Now</a>
+    </nav>
+
+    <header class="hero stories-hero" id="home">
+        <div class="hero-bg"></div>
+        <div id="canvas-container"></div>
+        <div class="hero-content" id="hero-3d">
+            <h1 class="glitch" data-text="Our Journey">Our Journey</h1>
+            <h2>Data-Driven Artistry</h2>
+            <p>We blend royal aesthetics with raw predictive power. Discover our unique style and how we've propelled businesses to market dominance.</p>
+        </div>
+    </header>
+
+    <section id="our-style" class="approach-section">
+        <div class="section-header reveal">
+            <h2>Our Style</h2>
+            <p>Premium. Royal. Uncompromising.</p>
+        </div>
+        <div class="services-container">
+            <div class="service-row reveal">
+                <div class="service-text">
+                    <h3>The Intersection of Art and AI</h3>
+                    <p>At GROWH DIGITAL, we believe that rapid scaling doesn't mean sacrificing your brand's soul. We engineer high-performance, automated campaigns that are visually breathtaking. Our style is defined by deep, immersive aesthetics—neon accents, fluid 3D motion, and glassmorphism—ensuring your brand is perceived as premium from the very first impression.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="case-studies" class="services-section">
+        <div class="section-header reveal">
+            <h2>Our Partners</h2>
+            <p style="max-width: 600px; margin: 0 auto 20px auto; line-height: 1.6;">
+                <strong style="color: var(--accent-cyan);">We don't work with every business.</strong><br>
+                We partner with a strictly limited number of clients so that our AI models and human experts can dedicate the intensive focus required to provide the absolute best results.
+            </p>
+            <p>Here are just a few brands we've accelerated:</p>
+        </div>
+        <div class="case-grid">
+            <div class="approach-card case-card reveal">
+                <div class="icon-3d" id="case-1-3d"></div>
+                <h3>Applewood</h3>
+                <p><strong>Industry:</strong> Automotive</p>
+                <br>
+                <p><strong>The Objective:</strong> Rapidly scale high-intent buyer acquisition.</p>
+                <br>
+                <p class="highlight-text" style="color: var(--accent-cyan); font-weight: bold;">Result: Exponentially increased leads in just 3 months.</p>
+            </div>
+            
+            <div class="approach-card case-card reveal delay-1">
+                <div class="icon-3d" id="case-2-3d"></div>
+                <h3>Accents@Home</h3>
+                <p><strong>Industry:</strong> Furniture</p>
+                <br>
+                <p><strong>The Objective:</strong> Dominate search visibility and drive e-commerce volume.</p>
+                <br>
+                <p class="highlight-text" style="color: var(--accent-cyan); font-weight: bold;">Result: Massively increased web traffic in just 3 months.</p>
+            </div>
+            
+            <div class="approach-card case-card reveal delay-2">
+                <div class="icon-3d" id="case-3-3d"></div>
+                <h3>Remax</h3>
+                <p><strong>Industry:</strong> Real Estate</p>
+                <br>
+                <p><strong>The Objective:</strong> Automate and scale property inquiry generation.</p>
+                <br>
+                <p class="highlight-text" style="color: var(--accent-cyan); font-weight: bold;">Result: Dramatically increased qualified leads in just 3 months.</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="floating-tab-container">
+        <div class="floating-tab" id="get-in-touch-btn">
+            <span>CONNECT NOW</span>
+            <div class="pulse-ring"></div>
+        </div>
+        <div class="floating-modal glass-panel" id="get-in-touch-modal">
+            <button class="close-modal" id="close-modal-btn">&times;</button>
+            <h3>Initialize Connection</h3>
+            <p>Our AI is ready to analyze your growth potential.</p>
+            <div id="modal-form-content">
+                <input type="text" id="floating-name" placeholder="Name" class="modal-input">
+                <input type="email" id="floating-email" placeholder="Email Address" class="modal-input">
+                <input type="tel" id="floating-phone" placeholder="Phone Number" class="modal-input">
+                <input type="text" id="floating-business" placeholder="Business Type / Industry" class="modal-input">
+                <button class="btn btn-primary full-width" id="floating-submit">Transmit</button>
+                <p id="floating-status" style="display:none; color: var(--accent-cyan); font-size: 0.8rem; margin-top: 10px;"></p>
+            </div>
+            <div id="modal-success-content" style="display: none; text-align: center; padding-top: 20px;">
+                <div style="font-size: 3rem; color: var(--accent-cyan); margin-bottom: 10px;">✓</div>
+                <h4 style="font-size: 1.2rem; color: white; margin-bottom: 10px;">Connection Established</h4>
+                <p style="margin-bottom: 15px;">Your unique 24-Hour Access Code is:</p>
+                <div id="access-code-display" style="background: rgba(0,240,255,0.1); border: 1px solid var(--accent-cyan); color: var(--accent-cyan); padding: 15px; font-size: 1.5rem; font-family: monospace; letter-spacing: 2px; border-radius: 10px; margin-bottom: 15px;">AX-0000</div>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Please save this code to reconnect with our AI.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">GROWH<span>DIGITAL</span></div>
+            <p>&copy; 2026 GROWH DIGITAL. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

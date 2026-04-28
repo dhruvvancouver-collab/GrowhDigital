@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GROWH DIGITAL | Exponential Growth Through AI</title>
+    <meta name="description" content="A digital marketing agency leveraging AI techniques, data analysis, and predictive modeling to multiply business growth in record time.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <div class="ambient-background">
+        <div class="blob blob-purple"></div>
+        <div class="blob blob-cyan"></div>
+        <div class="blob blob-purple-2"></div>
+    </div>
+    <canvas id="sparkles-canvas"></canvas>
+    <nav class="navbar">
+        <div class="logo">GROWH<span>DIGITAL</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#approach">Our Approach</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="stories.html">Success Stories</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Scale Now</a>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div id="canvas-container"></div>
+        <div class="hero-content" id="hero-3d">
+            <h1 class="glitch" data-text="Scale Exponentially">Scale Exponentially</h1>
+            <h2>With AI-Driven Marketing</h2>
+            <p>We use advanced artificial intelligence, predictive data analysis, and unique automated strategies to multiply your business growth in record time.</p>
+            <div class="cta-group">
+                <a href="#contact" class="btn btn-glow">Get Your AI Strategy</a>
+                <a href="#approach" class="btn btn-secondary">Learn How</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="approach" class="approach-section">
+        <div class="section-header reveal">
+            <h2>The AI Advantage</h2>
+            <p>Traditional marketing guesses. Our AI knows.</p>
+        </div>
+        <div class="approach-grid">
+            <div class="approach-card reveal">
+                <div class="icon-3d" id="approach-1-3d"></div>
+                <h3>Predictive Analysis</h3>
+                <p>We analyze millions of data points to predict market trends and consumer behavior before your competitors even react.</p>
+            </div>
+            <div class="approach-card reveal delay-1">
+                <div class="icon-3d" id="approach-2-3d"></div>
+                <h3>Rapid Automation</h3>
+                <p>Launch, test, and optimize thousands of ad variations simultaneously using our proprietary machine learning algorithms.</p>
+            </div>
+            <div class="approach-card reveal delay-2">
+                <div class="icon-3d" id="approach-3-3d"></div>
+                <h3>Multiplied Growth</h3>
+                <p>By removing human error and capitalizing on data, we compress years of growth into months.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="section-header reveal">
+            <h2>Our Unique Techniques</h2>
+        </div>
+        <div class="services-container">
+            <div class="service-row reveal">
+                <div class="service-text">
+                    <h3>AI-Powered SEO</h3>
+                    <p>We don't just target keywords; our natural language processing models generate perfectly optimized, high-authority content clusters that dominate search engines autonomously.</p>
+                </div>
+                <div class="service-visual glass-panel" id="service-1-3d"></div>
+            </div>
+            <div class="service-row reverse reveal">
+                <div class="service-text">
+                    <h3>Algorithmic Ad Buying</h3>
+                    <p>Our custom scripts connect directly to ad platforms, adjusting bids in real-time based on conversion probability, maximizing your ROAS mathematically.</p>
+                </div>
+                <div class="service-visual glass-panel" id="service-2-3d"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="results" class="results-section">
+        <div class="results-content reveal">
+            <h2>The Multiplication Factor</h2>
+            <p>See how our AI integration scales user growth and revenue exponentially compared to traditional marketing.</p>
+            <div class="stats-grid">
+                <div class="stat">
+                    <span class="number" data-target="450">0</span><span>%</span>
+                    <span class="label">Average ROI Increase</span>
+                </div>
+                <div class="stat">
+                    <span class="number" data-target="3">0</span><span>x</span>
+                    <span class="label">Faster Scaling</span>
+                </div>
+            </div>
+        </div>
+        <div class="results-visual reveal">
+            <img src="assets/growth-graph.png" alt="Exponential Growth Graph">
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-container glass-panel reveal">
+            <h2>Ready to Scale?</h2>
+            <p>Enter your parameters and let our AI model your growth trajectory.</p>
+            <form id="contact-form" class="form-grid">
+                <div class="form-group"><input type="text" name="name" placeholder="Name" required></div>
+                <div class="form-group"><input type="email" name="email" placeholder="Email" required></div>
+                <div class="form-group"><input type="text" name="business_url" placeholder="Business URL"></div>
+                <button type="submit" class="btn btn-glow full-width" id="submit-btn">Analyze My Business</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="floating-tab-container">
+        <div class="floating-tab" id="get-in-touch-btn">
+            <span>CONNECT NOW</span>
+            <div class="pulse-ring"></div>
+        </div>
+        <div class="floating-modal glass-panel" id="get-in-touch-modal">
+            <button class="close-modal" id="close-modal-btn">&times;</button>
+            <h3>Initialize Connection</h3>
+            <p>Our AI is ready to analyze your growth potential.</p>
+            <div id="modal-form-content">
+                <input type="text" id="floating-name" placeholder="Name" class="modal-input">
+                <input type="email" id="floating-email" placeholder="Email Address" class="modal-input">
+                <input type="tel" id="floating-phone" placeholder="Phone Number" class="modal-input">
+                <input type="text" id="floating-business" placeholder="Business Type / Industry" class="modal-input">
+                <button class="btn btn-primary full-width" id="floating-submit">Transmit</button>
+                <p id="floating-status" style="display:none; color: var(--accent-cyan); font-size: 0.8rem; margin-top: 10px;"></p>
+            </div>
+            <div id="modal-success-content" style="display: none; text-align: center; padding-top: 20px;">
+                <div style="font-size: 3rem; color: var(--accent-cyan); margin-bottom: 10px;">✓</div>
+                <h4 style="font-size: 1.2rem; color: white; margin-bottom: 10px;">Connection Established</h4>
+                <p style="margin-bottom: 15px;">Your unique 24-Hour Access Code is:</p>
+                <div id="access-code-display" style="background: rgba(0,240,255,0.1); border: 1px solid var(--accent-cyan); color: var(--accent-cyan); padding: 15px; font-size: 1.5rem; font-family: monospace; letter-spacing: 2px; border-radius: 10px; margin-bottom: 15px;">AX-0000</div>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Please save this code to reconnect with our AI.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">GROWH<span>DIGITAL</span></div>
+            <p>&copy; 2026 GROWH DIGITAL. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
